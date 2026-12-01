@@ -1,6 +1,6 @@
 # Oracle scoreboard
 
-_Generated 2026-11-30 09:58 AEDT_
+_Generated 2026-12-01 18:29 AEDT_
 
 ## Headline
 
