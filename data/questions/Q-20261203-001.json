@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261203-001",
+  "title": "Will Polymarket be right about every Fed decision in 2026?",
+  "question_text": "Will Polymarket be right about every Fed decision in 2026?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market 2lCSI9SAL2",
+  "resolution_deadline": "2026-12-09T19:00:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 6,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "2lCSI9SAL2",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-2lCSI9SAL2.json",
+  "created_at": "2026-12-03T18:36:41.635936Z",
+  "created_by": "import"
+}
