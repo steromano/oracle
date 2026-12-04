@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261204-001",
+  "title": "Is Martin Shkreli’s claim of P=BQP from OpenAI legitimate?",
+  "question_text": "Is Martin Shkreli’s claim of P=BQP from OpenAI legitimate?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market N5UUc6tt5E",
+  "resolution_deadline": "2026-12-11T20:39:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 6,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "N5UUc6tt5E",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-N5UUc6tt5E.json",
+  "created_at": "2026-12-04T23:38:29.799399Z",
+  "created_by": "import"
+}

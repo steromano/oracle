@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261204-002",
+  "title": "Will Anthropic (ANT) close above $100.00 on Friday, December 4, 2026?",
+  "question_text": "Will Anthropic (ANT) close above $100.00 on Friday, December 4, 2026?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market SlsOSC2Qy2",
+  "resolution_deadline": "2026-12-04T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 0,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "SlsOSC2Qy2",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-SlsOSC2Qy2.json",
+  "created_at": "2026-12-04T23:38:29.799399Z",
+  "created_by": "import"
+}
