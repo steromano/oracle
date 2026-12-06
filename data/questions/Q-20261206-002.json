@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261206-002",
+  "title": "Jensen Huang TIME CEO of the Year?",
+  "question_text": "Jensen Huang TIME CEO of the Year?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market EPzEZEPgEd",
+  "resolution_deadline": "2026-12-06T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 0,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "EPzEZEPgEd",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-EPzEZEPgEd.json",
+  "created_at": "2026-12-06T23:04:31.496872Z",
+  "created_by": "import"
+}

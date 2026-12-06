@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261206-001",
+  "title": "Will I get a formal job offer on or before Dec 15?",
+  "question_text": "Will I get a formal job offer on or before Dec 15?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market Unq9PptLAq",
+  "resolution_deadline": "2026-12-15T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 9,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "Unq9PptLAq",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-Unq9PptLAq.json",
+  "created_at": "2026-12-06T23:04:31.496872Z",
+  "created_by": "import"
+}
