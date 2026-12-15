@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261215-001",
+  "title": "Will GTA 6 be decompiled within a month of release",
+  "question_text": "Will GTA 6 be decompiled within a month of release",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market Aq22ZAEPsR",
+  "resolution_deadline": "2026-12-19T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 4,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "Aq22ZAEPsR",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-Aq22ZAEPsR.json",
+  "created_at": "2026-12-15T13:09:32.239548Z",
+  "created_by": "import"
+}
