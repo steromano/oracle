@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261216-002",
+  "title": "\"Avengers: Doomsday\" breaks the record for the biggest opening weekend of all time?",
+  "question_text": "\"Avengers: Doomsday\" breaks the record for the biggest opening weekend of all time?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market tyNgzgQQQc",
+  "resolution_deadline": "2026-12-26T01:16:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 9,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "tyNgzgQQQc",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-tyNgzgQQQc.json",
+  "created_at": "2026-12-16T23:19:29.558453Z",
+  "created_by": "import"
+}

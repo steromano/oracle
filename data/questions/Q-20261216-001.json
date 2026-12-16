@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261216-001",
+  "title": "\"Dune: Part Three\" opening weekend >$100 million?",
+  "question_text": "\"Dune: Part Three\" opening weekend >$100 million?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market U8NqyNUunA",
+  "resolution_deadline": "2026-12-20T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 4,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "U8NqyNUunA",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-U8NqyNUunA.json",
+  "created_at": "2026-12-16T23:19:29.558453Z",
+  "created_by": "import"
+}
