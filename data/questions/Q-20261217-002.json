@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261217-002",
+  "title": "\"Avengers: Doomsday\" opening weekend >$375 million?",
+  "question_text": "\"Avengers: Doomsday\" opening weekend >$375 million?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market QRLCUq5q9A",
+  "resolution_deadline": "2026-12-20T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 3,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "QRLCUq5q9A",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-QRLCUq5q9A.json",
+  "created_at": "2026-12-17T20:57:23.942505Z",
+  "created_by": "import"
+}
