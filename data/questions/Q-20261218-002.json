@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261218-002",
+  "title": "[ACX 2026] Will the FDA approve a psilocybin treatment during 2026?",
+  "question_text": "[ACX 2026] Will the FDA approve a psilocybin treatment during 2026?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market tCgO9uL0ql",
+  "resolution_deadline": "2026-12-31T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 13,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "tCgO9uL0ql",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-tCgO9uL0ql.json",
+  "created_at": "2026-12-18T20:55:46.523346Z",
+  "created_by": "import"
+}
