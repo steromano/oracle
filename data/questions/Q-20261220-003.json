@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261220-003",
+  "title": "All Millennium Prize Problems solved before EOY?",
+  "question_text": "All Millennium Prize Problems solved before EOY?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market IRICALPd0S",
+  "resolution_deadline": "2026-12-31T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 11,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "IRICALPd0S",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-IRICALPd0S.json",
+  "created_at": "2026-12-20T20:27:26.304688Z",
+  "created_by": "import"
+}
