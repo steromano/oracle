@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261221-003",
+  "title": "More than 70% of U.S. population believe Trump is too old to be president by EOY 2026",
+  "question_text": "More than 70% of U.S. population believe Trump is too old to be president by EOY 2026",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market 20RSRtSsPS",
+  "resolution_deadline": "2026-12-31T00:00:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 9,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "20RSRtSsPS",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-20RSRtSsPS.json",
+  "created_at": "2026-12-21T23:27:28.500423Z",
+  "created_by": "import"
+}
