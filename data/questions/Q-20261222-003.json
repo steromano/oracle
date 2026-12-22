@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261222-003",
+  "title": "Will scaling current methods be enough to eliminate LLM hallucination?",
+  "question_text": "Will scaling current methods be enough to eliminate LLM hallucination?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market jIwBvL1UZp18IodWEybE",
+  "resolution_deadline": "2027-01-02T05:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 10,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "jIwBvL1UZp18IodWEybE",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-jIwBvL1UZp18IodWEybE.json",
+  "created_at": "2026-12-22T21:48:34.064789Z",
+  "created_by": "import"
+}

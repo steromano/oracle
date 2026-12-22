@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261222-004",
+  "title": "Will we conclude Tesla launched level 4 robotaxis in summer 2025?",
+  "question_text": "Will we conclude Tesla launched level 4 robotaxis in summer 2025?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market OZs0tAAnsp",
+  "resolution_deadline": "2027-01-01T00:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 9,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "OZs0tAAnsp",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-OZs0tAAnsp.json",
+  "created_at": "2026-12-22T21:48:34.064789Z",
+  "created_by": "import"
+}
