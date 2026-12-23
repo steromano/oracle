@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261223-004",
+  "title": "will i pass my math finals",
+  "question_text": "will i pass my math finals",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market scL0EgtEQq",
+  "resolution_deadline": "2026-12-23T22:00:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 0,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "scL0EgtEQq",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-scL0EgtEQq.json",
+  "created_at": "2026-12-23T21:49:36.705305Z",
+  "created_by": "import"
+}

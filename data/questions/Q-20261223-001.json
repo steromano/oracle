@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261223-001",
+  "title": "Will Maduro be the Leader of Venezuela at the end of 2026? [Polymarket]",
+  "question_text": "Will Maduro be the Leader of Venezuela at the end of 2026? [Polymarket]",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market 0NPg0LPUhE",
+  "resolution_deadline": "2026-12-28T06:00:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 4,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "0NPg0LPUhE",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-0NPg0LPUhE.json",
+  "created_at": "2026-12-23T21:49:36.705305Z",
+  "created_by": "import"
+}
