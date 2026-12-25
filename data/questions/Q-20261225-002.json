@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261225-002",
+  "title": "[ACX 2026] Will the US, UK or EU approve a gene editing therapy for a new condition during 2026?",
+  "question_text": "[ACX 2026] Will the US, UK or EU approve a gene editing therapy for a new condition during 2026?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market 0q6EgsdyEL",
+  "resolution_deadline": "2026-12-31T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 6,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "0q6EgsdyEL",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-0q6EgsdyEL.json",
+  "created_at": "2026-12-25T21:49:18.602640Z",
+  "created_by": "import"
+}
