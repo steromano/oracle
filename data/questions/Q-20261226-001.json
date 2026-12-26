@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261226-001",
+  "title": "Will the United States conduct a military strike against Cuba in 2026?",
+  "question_text": "Will the United States conduct a military strike against Cuba in 2026?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market yOOAnnpAQU",
+  "resolution_deadline": "2027-01-01T04:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 5,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "yOOAnnpAQU",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-yOOAnnpAQU.json",
+  "created_at": "2026-12-26T20:38:41.830447Z",
+  "created_by": "import"
+}

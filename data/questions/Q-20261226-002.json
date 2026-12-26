@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261226-002",
+  "title": "Will the US and Iran be at war on January 1st, 2027?",
+  "question_text": "Will the US and Iran be at war on January 1st, 2027?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market pUncsZnp2u",
+  "resolution_deadline": "2027-01-01T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 6,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "pUncsZnp2u",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-pUncsZnp2u.json",
+  "created_at": "2026-12-26T20:38:41.830447Z",
+  "created_by": "import"
+}

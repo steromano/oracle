@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261226-003",
+  "title": "Will China militarily seize any of Taiwan's outlying islands (Kinmen, Matsu, Wuqiu, Penghu) before the end of 2026?",
+  "question_text": "Will China militarily seize any of Taiwan's outlying islands (Kinmen, Matsu, Wuqiu, Penghu) before the end of 2026?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market tNUnHVatJtlGccnOESKc",
+  "resolution_deadline": "2027-01-01T07:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 5,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "tNUnHVatJtlGccnOESKc",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-tNUnHVatJtlGccnOESKc.json",
+  "created_at": "2026-12-26T20:38:41.830447Z",
+  "created_by": "import"
+}
