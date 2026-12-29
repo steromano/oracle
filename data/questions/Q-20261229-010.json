@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261229-010",
+  "title": "cuba free before 30 december?",
+  "question_text": "cuba free before 30 december?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market 2ZE8EyAhyp",
+  "resolution_deadline": "2026-12-29T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 0,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "2ZE8EyAhyp",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-2ZE8EyAhyp.json",
+  "created_at": "2026-12-29T22:34:30.077512Z",
+  "created_by": "import"
+}

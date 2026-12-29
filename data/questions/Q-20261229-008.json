@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261229-008",
+  "title": "Will I hit 1000 YouTube subscribers before January 1st",
+  "question_text": "Will I hit 1000 YouTube subscribers before January 1st",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market 0sU280PNs9",
+  "resolution_deadline": "2026-12-31T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 2,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "0sU280PNs9",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-0sU280PNs9.json",
+  "created_at": "2026-12-29T22:34:30.077512Z",
+  "created_by": "import"
+}

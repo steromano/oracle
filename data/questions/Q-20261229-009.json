@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261229-009",
+  "title": "Will a major AI lab announce that the weights of one of its models were compromised in a cyberattack before 2027?",
+  "question_text": "Will a major AI lab announce that the weights of one of its models were compromised in a cyberattack before 2027?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market uLLn6wlUfQqWItfeasU3",
+  "resolution_deadline": "2027-01-01T07:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 2,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "uLLn6wlUfQqWItfeasU3",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-uLLn6wlUfQqWItfeasU3.json",
+  "created_at": "2026-12-29T22:34:30.077512Z",
+  "created_by": "import"
+}
