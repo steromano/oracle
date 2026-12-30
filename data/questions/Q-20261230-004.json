@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261230-004",
+  "title": "Will the price of oil reach $150 before the end of 2026?",
+  "question_text": "Will the price of oil reach $150 before the end of 2026?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market 0XBGzrBjZAUzP7Mx2NCW",
+  "resolution_deadline": "2027-01-01T07:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 1,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "0XBGzrBjZAUzP7Mx2NCW",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-0XBGzrBjZAUzP7Mx2NCW.json",
+  "created_at": "2026-12-30T23:37:08.284792Z",
+  "created_by": "import"
+}

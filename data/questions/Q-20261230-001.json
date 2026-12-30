@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261230-001",
+  "title": "Donut Battery is essentially Lithium free?",
+  "question_text": "Donut Battery is essentially Lithium free?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market SAIUNdCI8U",
+  "resolution_deadline": "2027-01-01T03:50:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 1,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "SAIUNdCI8U",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-SAIUNdCI8U.json",
+  "created_at": "2026-12-30T23:37:08.284792Z",
+  "created_by": "import"
+}
