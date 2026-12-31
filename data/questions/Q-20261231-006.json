@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261231-006",
+  "title": "[ACX 2026] Will Nvidia's stock price close below $100 on any day in 2026?",
+  "question_text": "[ACX 2026] Will Nvidia's stock price close below $100 on any day in 2026?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market CQO5UAL0On",
+  "resolution_deadline": "2026-12-31T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 0,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "CQO5UAL0On",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-CQO5UAL0On.json",
+  "created_at": "2026-12-31T22:28:15.173458Z",
+  "created_by": "import"
+}

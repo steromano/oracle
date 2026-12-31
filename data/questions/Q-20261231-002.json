@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261231-002",
+  "title": "Will NASA establish a standard time zone or timekeeping method for the moon by the end of 2026",
+  "question_text": "Will NASA establish a standard time zone or timekeeping method for the moon by the end of 2026",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market Id3TfMR7oHldG81NkjLq",
+  "resolution_deadline": "2027-01-01T05:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 0,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "Id3TfMR7oHldG81NkjLq",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-Id3TfMR7oHldG81NkjLq.json",
+  "created_at": "2026-12-31T22:28:15.173458Z",
+  "created_by": "import"
+}

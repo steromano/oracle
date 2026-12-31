@@ -1,0 +1,25 @@
+{
+  "id": "Q-20261231-005",
+  "title": "Will Revolut launch a US Dollar stablecoin in 2026? [Ṁ10k liquidity]",
+  "question_text": "Will Revolut launch a US Dollar stablecoin in 2026? [Ṁ10k liquidity]",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market QI2ZsRUsdd",
+  "resolution_deadline": "2026-12-31T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 0,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "QI2ZsRUsdd",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-QI2ZsRUsdd.json",
+  "created_at": "2026-12-31T22:28:15.173458Z",
+  "created_by": "import"
+}

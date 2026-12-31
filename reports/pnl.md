@@ -1,11 +1,11 @@
 # Oracle P&L track (paper-trading vs market)
 
-_Generated 2026-12-31 10:37 AEDT_
+_Generated 2027-01-01 09:28 AEDT_
 
-**Caveat: N = 7 (< 30). The cumulative log-wealth curve is dominated by noise at this sample size (§9.4) — expect the first quarter to be pure luck. Do not read a trend into these numbers yet.**
+**Caveat: N = 8 (< 30). The cumulative log-wealth curve is dominated by noise at this sample size (§9.4) — expect the first quarter to be pure luck. Do not read a trend into these numbers yet.**
 
-- **Trades (market-baselined questions):** 7
-- **Bets placed (non-zero edge):** 7
+- **Trades (market-baselined questions):** 8
+- **Bets placed (non-zero edge):** 8
 - **Cumulative log-wealth:** insufficient N
 - **Hit rate:** insufficient N
 - **Average edge captured:** insufficient N
