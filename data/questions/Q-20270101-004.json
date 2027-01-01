@@ -1,0 +1,25 @@
+{
+  "id": "Q-20270101-004",
+  "title": "Will there be a single-person unicorn before 2027?",
+  "question_text": "Will there be a single-person unicorn before 2027?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market JcmGpnkEnUzo0ZNh3Tkg",
+  "resolution_deadline": "2027-01-02T05:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 0,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "JcmGpnkEnUzo0ZNh3Tkg",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-JcmGpnkEnUzo0ZNh3Tkg.json",
+  "created_at": "2027-01-01T22:32:15.579099Z",
+  "created_by": "import"
+}

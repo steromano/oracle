@@ -1,0 +1,42 @@
+{
+  "forecast_id": "F-20260705-016",
+  "question_id": "Q-20260705-020",
+  "outcome": "no",
+  "resolved_at": "2027-01-01T22:32:18.682880Z",
+  "resolution_evidence": "auto-resolved from polymarket market 560317",
+  "scores": {
+    "brier": 0.002025,
+    "stream_brier": 0.002025,
+    "log": 0.046043938501406846
+  },
+  "baseline_scores": {
+    "always-0.5": {
+      "brier": 0.25,
+      "stream_brier": 0.25,
+      "log": 0.6931471805599453
+    },
+    "base-rate-only": {
+      "brier": 0.0016,
+      "stream_brier": 0.0016,
+      "log": 0.040821994520255166
+    },
+    "market": {
+      "brier": 0.011024999999999998,
+      "stream_brier": 0.011024999999999998,
+      "log": 0.11093156070728166
+    },
+    "naive-claude": {
+      "brier": 0.0004,
+      "stream_brier": 0.0004,
+      "log": 0.020202707317519466
+    }
+  },
+  "pnl": {
+    "direction": "no",
+    "stake": 0.14285714285714285,
+    "entry_price": 0.895,
+    "payoff": 0.016759776536312845,
+    "log_wealth_delta": 0.01662088123604028
+  },
+  "spec_defect_audit": null
+}

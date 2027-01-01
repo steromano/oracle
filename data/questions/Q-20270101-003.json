@@ -1,0 +1,25 @@
+{
+  "id": "Q-20270101-003",
+  "title": "Will an AI Minecraft Agent defeat the Ender Dragon before 2027?",
+  "question_text": "Will an AI Minecraft Agent defeat the Ender Dragon before 2027?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market S09PzUCuOp",
+  "resolution_deadline": "2027-01-01T23:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 0,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "S09PzUCuOp",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-S09PzUCuOp.json",
+  "created_at": "2027-01-01T22:32:15.579099Z",
+  "created_by": "import"
+}

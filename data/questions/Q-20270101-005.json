@@ -1,0 +1,25 @@
+{
+  "id": "Q-20270101-005",
+  "title": "Will Elizabeth Holmes be in jail on Jan 1 2027?",
+  "question_text": "Will Elizabeth Holmes be in jail on Jan 1 2027?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market wd9giVEambpkA0Q9FYGg",
+  "resolution_deadline": "2027-01-02T03:00:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 0,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "wd9giVEambpkA0Q9FYGg",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-wd9giVEambpkA0Q9FYGg.json",
+  "created_at": "2027-01-01T22:32:15.579099Z",
+  "created_by": "import"
+}

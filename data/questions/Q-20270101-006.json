@@ -1,0 +1,25 @@
+{
+  "id": "Q-20270101-006",
+  "title": "Will there be any significant legislation or executive orders cancelling vote-by-mail in the 2026 federal elections?",
+  "question_text": "Will there be any significant legislation or executive orders cancelling vote-by-mail in the 2026 federal elections?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market 0PNtC5yg5u",
+  "resolution_deadline": "2027-01-04T07:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 2,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "0PNtC5yg5u",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-0PNtC5yg5u.json",
+  "created_at": "2027-01-01T22:32:15.579099Z",
+  "created_by": "import"
+}

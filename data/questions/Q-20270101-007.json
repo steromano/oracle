@@ -1,0 +1,25 @@
+{
+  "id": "Q-20270101-007",
+  "title": "Will OpenAI pay scientific publishers for content by EOY 2025?",
+  "question_text": "Will OpenAI pay scientific publishers for content by EOY 2025?",
+  "q_type": "binary",
+  "thresholds": null,
+  "resolution_criteria": "",
+  "resolution_source": "manifold market 5M2I0YYBYCstkwDI3yDK",
+  "resolution_deadline": "2027-01-02T07:59:00Z",
+  "edge_cases": "Resolves VOID if the source market voids or is marked N/A.",
+  "domain": "other",
+  "horizon_days": 0,
+  "linked_markets": [
+    {
+      "platform": "manifold",
+      "market_id": "5M2I0YYBYCstkwDI3yDK",
+      "price_at_creation": null
+    }
+  ],
+  "origin": "import",
+  "blind": true,
+  "sealed_snapshot": "data/sealed/manifold-5M2I0YYBYCstkwDI3yDK.json",
+  "created_at": "2027-01-01T22:32:15.579099Z",
+  "created_by": "import"
+}
